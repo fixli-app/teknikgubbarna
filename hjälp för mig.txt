@@ -1,0 +1,5 @@
+cd "C:\Users\haris\Desktop\Teknikgubbarna"
+git remote -v
+git add -A
+git commit -m "Uppdatera webbplatsen"
+git push -u origin main

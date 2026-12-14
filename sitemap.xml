@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teknikgubbarna.se/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://teknikgubbarna.se/om-oss.html</loc>
@@ -13,6 +13,10 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://teknikgubbarna.se/teknikhjalp-hemma.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://teknikgubbarna.se/integritetspolicy.html</loc>
   </url>
   <url>
@@ -20,7 +24,7 @@
   </url>
   <url>
     <loc>https://teknikgubbarna.se/en.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://teknikgubbarna.se/about-en.html</loc>
@@ -29,6 +33,10 @@
   <url>
     <loc>https://teknikgubbarna.se/web-design-en.html</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://teknikgubbarna.se/home-tech-support-en.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://teknikgubbarna.se/privacy-policy-en.html</loc>
